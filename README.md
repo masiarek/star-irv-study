@@ -2,6 +2,8 @@
 
 **[Open the interactive report](https://masiarek.github.io/star-irv-study/Explore.html)** · [Read the research plan](Study-plan.md) · [Read a review of this pilot](https://github.com/masiarek/star-voting-research-topics/blob/master/reviews/star_irv_study_review.md)
 
+**A newer version exists.** [When do STAR and RCV-IRV agree?](https://masiarek.github.io/star-voting-library/06_Other/simulations/winner_agreement/index.html) in the STAR Voting Library continues this study with robustness checks and proofs. This repository keeps the original pilot.
+
 **An exploratory pilot, not a finding.** It was built with AI assistants and has had no human peer review. The review lists what to change before relying on it, starting with how voters use the star scale.
 
 **Free to use.** Take it, change it and publish your own study under your own name. No permission or credit is needed. The code is under the [MIT licence](LICENSE), and its condition of keeping the copyright notice is waived for the material in this repository. The linked projects keep their own licences.
